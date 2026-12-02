@@ -2,7 +2,11 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-
+def apply_coupon(total,code):
+    if code == "SAVE10":
+        return round(total * 0.9, 2)
+        return total
+        
 def calculate_total(prices):
     return sum(prices)
 
