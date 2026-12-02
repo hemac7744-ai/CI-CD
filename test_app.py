@@ -9,4 +9,3 @@ def test_home_page():
 
 def test_total():
     assert calculate_total([100, 200, 50]) == 350
-
